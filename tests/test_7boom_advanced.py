@@ -29,9 +29,13 @@ def run_script_with_input(value: int) -> str:
         (7, "Boom"),
         (777, "Boom"),
         (14, "Boom"),  # divisible by 7, no digit 7
+        (12, ""),
         (1523, ""),
         (444, ""),
+        (63, "Boom"),  # divisible by 7
         (175714, "Boom"),
+        (1_000_000_000, ""),
+        (8_000_000, ""),
     ],
 )
 def test_boom_only_when_digit_seven_present(value: int, expected: str):
